@@ -1,10 +1,16 @@
 Middle East Economic Analysis (1990–2024) using SQL
-Project Overview
+
+Project Overview:
+
 This project analyzes economic indicators of Middle Eastern countries from 1990 to 2024 using SQL. The dataset contains macroeconomic variables such as GDP, inflation, unemployment, life expectancy, exports, imports, and global oil prices.
 The objective of this project is to demonstrate data analysis, SQL querying, and analytical insights that can be used for economic research, policy analysis, and data analytics portfolio development.
-Dataset Description
+
+Dataset Description:
+
 The dataset contains yearly economic data for multiple Middle Eastern countries.
-Key Variables
+
+Key Variables:
+
 Column Name	Description
 Country	Name of the country
 Year	Observation year
@@ -17,7 +23,7 @@ Exports_pct_GDP	Exports as % of GDP
 Imports_pct_GDP	Imports as % of GDP
 Brent_Oil_Price_USD_per_barrel	Global Brent oil price
 
-Project Objectives
+Project Objectives:
 The project aims to:
 •	Analyze economic growth patterns across countries.
 •	Examine inflation and unemployment trends.
@@ -25,14 +31,16 @@ The project aims to:
 •	Identify top-performing economies over time.
 •	Apply advanced SQL techniques for economic data analysis.
 
-Tools and Technologies
+Tools and Technologies:
+
 The project uses the following tools:
 •	SQL – Data querying and analysis
 •	Relational Database (MySQL / PostgreSQL / SQLite compatible)
 •	CSV Dataset – Source data format
 •	Data Analytics Techniques – Aggregation, ranking, trend analysis, and window functions
 
-SQL Analysis Tasks
+SQL Analysis Tasks:
+
 1 Basic Economic Analysis
 Examples include:
 •	Average GDP growth by country
@@ -48,7 +56,8 @@ FROM middle_east_economic_data
 GROUP BY Country
 ORDER BY avg_gdp_growth DESC;
 
-Advanced SQL Analysis
+Advanced SQL Analysis:
+
 Window Function Analysis
 Advanced queries use window functions to perform analytical calculations.
 GDP Ranking by Year
